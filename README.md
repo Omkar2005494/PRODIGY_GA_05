@@ -112,14 +112,6 @@ python style_transfer.py --content examples/content_dancing.jpg --style examples
 
 ---
 
-## 📸 Screenshots
-
-*(Add screenshots of your UI here before publishing to GitHub/LinkedIn)*
-- **Interface Overview**
-- **Side-by-Side Comparison Output**
-- **Runtime Statistics Panel**
-
----
 
 ## 🔮 Future Improvements
 

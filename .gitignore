@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+outputs/
+logs/
+.DS_Store
+*.pth
